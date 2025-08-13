@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Attendance System</title>
+</head>
+<body>
+    <h1>Attendance Management System</h1>
+
+    <!-- Student Registration Form -->
+    <h2>Register Student</h2>
+    <form action="/register" method="POST" enctype="multipart/form-data">
+        <label for="reg_number">Registration Number:</label>
+        <input type="text" id="reg_number" name="reg_number" required>
+        <br><br>
+        <label for="image">Upload Image:</label>
+        <input type="file" id="image" name="image" accept="image/*" required>
+        <br><br>
+        <button type="submit">Register</button>
+    </form>
+
+    <!-- Mark Attendance Button -->
+    <h2>Mark Attendance</h2>
+    <a href="/attendance"><button>Start Attendance</button></a>
+</body>
+</html>

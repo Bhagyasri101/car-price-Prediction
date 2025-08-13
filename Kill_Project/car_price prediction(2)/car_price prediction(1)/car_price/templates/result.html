@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Car Price Prediction</title>
+    <!-- Link to External CSS -->
+    <link rel="stylesheet" href="static/css/styles.css">
+</head>
+<body>
+    <!-- Main Container -->
+    <div class="container">
+        <!-- Page Title -->
+        <h1>Car Price Prediction</h1>
+
+        <!-- Result Box: Displays the predicted price -->
+        <div class="result-box">
+            <h2>Predicted Price: ${{ prediction }}</h2>
+        </div>
+
+        <!-- Try Again Button -->
+        <button class="try-again-btn" onclick="window.location.href='{{ url_for('home') }}';">
+            Try Again
+        </button>
+    </div>
+
+    <!-- Footer Section -->
+    <footer>
+        <p>&copy; 2025 Car Price Predictor. All rights reserved.</p>
+    </footer>
+</body>
+</html>
